@@ -142,7 +142,7 @@ twilio==6.50.1
 typeguard==2.13.3
 typing-extensions==3.10.0.2
 tzlocal==2.1
-ujson==5.12.0
+ujson==5.13.0
 urllib3==2.8.0
 uvloop==0.14.0
 wcwidth==0.2.5
