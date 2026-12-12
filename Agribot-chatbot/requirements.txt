@@ -110,11 +110,11 @@ rsa==4.8
 ruamel.yaml==0.16.13
 ruamel.yaml.clib==0.2.6
 s3transfer==0.5.2
-sanic==20.9.1
+sanic==20.12.7
 Sanic-Cors==0.10.0.post3
 sanic-jwt==1.6.0
 Sanic-Plugins-Framework==0.9.5
-scikit-learn==0.24.2
+scikit-learn==1.0.1
 scipy==1.7.3
 sentry-sdk==2.54.0
 six==1.15.0
@@ -147,7 +147,7 @@ urllib3==2.8.0
 uvloop==0.14.0
 wcwidth==0.2.5
 webexteamssdk==1.6
-websockets==8.1
+websockets==9.1
 Werkzeug==3.1.9
 wrapt==1.12.1
 yarl==1.7.2
