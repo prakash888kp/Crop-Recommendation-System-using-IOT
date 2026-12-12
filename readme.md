@@ -81,7 +81,7 @@
 
 ### Running the chatbot
 
-> rasa run --enable-api --cors "*"
+> rasa run
 
 > rasa run actions
 
@@ -96,4 +96,7 @@
 ## Selected For
 
 - This Project is selected for TNSCST
+
+
+**Security note:** the pinned Rasa 2.8.27 release is affected by CVE-2024-49375. Do not enable its HTTP API with `--enable-api`; use the default server mode only until a compatible patched Rasa dependency set is available. See [SECURITY_NOTES.md](SECURITY_NOTES.md).
 
